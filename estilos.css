@@ -1,0 +1,169 @@
+/* Tipografía general */
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  background: #ffffff;
+  color: #333;
+}
+
+/* Menú superior */
+.menu {
+  background-color: white;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px 30px;
+  border-bottom: 2px solid #ccc;
+}
+
+.logo {
+  height: 50px;
+}
+
+.menu ul {
+  list-style: none;
+  display: flex;
+  gap: 10px;
+  margin: 0;
+  padding: 0;
+}
+
+.menu ul li {
+  display: flex;
+  align-items: center;
+}
+
+/* Encabezado principal */
+.hero {
+  text-align: center;
+  padding: 30px 20px 10px;
+}
+
+.titulo-bienvenida {
+  font-family: 'Playfair Display', serif;
+  font-size: 36px;
+  font-weight: 600;
+  text-align: center;
+  color: #2c2c2c;
+  margin-bottom: 20px;
+}
+
+/* Imagen del campus */
+.imagen-principal-campus {
+  width: 600px;
+  height: 600px;
+  object-fit: cover;
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.25);
+  margin: 20px auto;
+  display: block;
+}
+
+/* Animación de entrada */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.imagen-animada {
+  animation: fadeIn 1.2s ease-out;
+}
+
+/* Secciones generales */
+.section {
+  padding: 20px;
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.red-title {
+  color: #c00000;
+}
+
+/* Fondo rojo para misión y visión */
+.red-bg {
+  background-color: #ffeaea;
+  border-top: 1px solid #ddd;
+}
+
+/* Imagen cuadrada historia */
+.historia-contenido {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+.historia-contenido p {
+  flex: 1;
+  text-align: justify;
+}
+
+.imagen-cuadrada-historia {
+  width: 200px;
+  height: 200px;
+  object-fit: cover;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+}
+
+/* Botón visual */
+.boton-imagen {
+  max-width: 180px;
+  cursor: pointer;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+  display: block;
+  margin: 10px auto;
+  border-radius: 8px;
+}
+
+.boton-imagen:hover {
+  transform: scale(1.08);
+  box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+}
+
+/* Botón con texto */
+.boton-imagen-con-texto {
+  position: relative;
+  display: block;
+  max-width: 180px;
+  margin: 10px auto;
+  text-decoration: none;
+}
+
+.boton-imagen-con-texto img {
+  width: 100%;
+  border-radius: 8px;
+}
+
+.texto-boton {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  color: white;
+  font-weight: bold;
+  font-size: 14px;
+  pointer-events: none;
+  text-align: center;
+  padding: 3px 6px;
+  text-shadow: 0 0 6px rgba(0, 0, 0, 0.6);
+}
+
+/* Pie de página */
+footer {
+  background-color: #004080;
+  color: white;
+  padding: 20px;
+  text-align: center;
+}
+
+.footer-container {
+  max-width: 800px;
+  margin: auto;
+}
